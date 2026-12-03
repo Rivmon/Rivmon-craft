@@ -227,6 +227,20 @@ footer{padding:28px 0 44px;color:var(--muted2);font-size:12.5px}
         </div>
       </div>
     </article>
+    <article class="project" style="max-width:760px;margin-top:20px">
+      <div class="project-top">
+        <div class="proj-meta"><span class="proj-no">PERSONAL PROJECT</span><span class="private">個人開発</span></div>
+        <h3>AIエージェント協働による漫画連載パイプライン <span>脚本〜作画〜投稿準備を複数のLLMと自作ツールで自動化</span></h3>
+      </div>
+      <div class="project-body">
+        <div class="problem"><b>解決した課題</b><p>個人連載の漫画制作では、脚本・検収・作画・文字入れ・組立・投稿準備の全工程を一人で抱えることになり、1話あたりの制作時間が長く、事実・数値の検収や作画の一貫性が属人化していた。</p></div>
+        <p class="project-desc">制作工程を9段階に定義し、段階ごとに担当AIエージェント（脚本：ChatGPT、言語・事実検収：Gemini、構成編集：Claude）と成果物、検収観点を固定した「リレー方式」で回すパイプラインです。共有リポジトリ（Git）を単一の情報源とし、確定事実を文書化して検収エージェントが毎回照合することで、数値や設定の誤りを公開前に検出します。画像生成（OpenAI Images API、キャラクターシート参照で画風を固定）、ナレーション帯や吹き出し等を座標指定で合成する文字入れ、ストリップ組立までを自作ツールで自動化し、SNS漫画の連載を一人で運用しています。開始1週間で第2話までを3プラットフォームに公開し、第3話も制作完了しています。</p>
+        <div class="tech">
+          <div class="tech-label">使用技術</div>
+          <div class="chips"><span class="chip">Node.js</span><span class="chip">Python</span><span class="chip">OpenAI API</span><span class="chip">LLMエージェント連携</span><span class="chip">Git・GitHub</span><span class="chip">Pillow（画像処理）</span><span class="chip">自動化</span></div>
+        </div>
+      </div>
+    </article>
   </section>
 
   <section id="career">
